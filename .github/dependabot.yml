@@ -1,0 +1,10 @@
+version: 2
+updates:
+  - package-ecosystem: nix
+    directory: /
+    schedule:
+      interval: cron
+      cronjob: "37 21 * * 3,6"
+    groups:
+      flake-inputs:
+        patterns: ["*"]
