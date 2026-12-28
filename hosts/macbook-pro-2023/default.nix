@@ -14,6 +14,12 @@
     };
     optimise.automatic = true;
     settings.experimental-features = "nix-command flakes";
+    settings.extra-substituters = [
+      "https://kentaro-tools.cachix.org"
+    ];
+    settings.extra-trusted-public-keys = [
+      "kentaro-tools.cachix.org-1:8ADuB0Dk9p8uFuMRoahRCzRQ4RE7pVa00arTywpmXO4="
+    ];
   };
 
   system.primaryUser = "kengo";

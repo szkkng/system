@@ -156,6 +156,12 @@
         "nix-command"
         "flakes"
       ];
+      extra-substituters = [
+        "https://kentaro-tools.cachix.org"
+      ];
+      extra-trusted-public-keys = [
+        "kentaro-tools.cachix.org-1:8ADuB0Dk9p8uFuMRoahRCzRQ4RE7pVa00arTywpmXO4="
+      ];
     };
     gc = {
       automatic = true;
