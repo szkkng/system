@@ -13,6 +13,7 @@ require("conform").setup({
     markdown = { "prettierd" },
     yaml = { "prettierd" },
     nix = { "nixfmt" },
+    zig = { "zigfmt" },
   },
   format_on_save = {
     timeout_ms = 500,
