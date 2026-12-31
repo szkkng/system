@@ -20,6 +20,10 @@
       "rev": "5be654f2232c10ddcad19c1607a67b6b4b78fc29",
       "src": "https://github.com/lewis6991/gitsigns.nvim"
     },
+    "lean.nvim": {
+      "rev": "22a6cf97b18b10c04cff1d1f48c777c12f26cd98",
+      "src": "https://github.com/Julian/lean.nvim"
+    },
     "nvim-lspconfig": {
       "rev": "16286347bdba1333c7d124d9de9fe6630731b2b2",
       "src": "https://github.com/neovim/nvim-lspconfig"
