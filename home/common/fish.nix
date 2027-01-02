@@ -12,10 +12,6 @@
         src = pkgs.fishPlugins.autopair.src;
       }
       {
-        name = "fzf";
-        src = pkgs.fishPlugins.fzf.src;
-      }
-      {
         name = "pure";
         src = pkgs.fishPlugins.pure.src;
       }
