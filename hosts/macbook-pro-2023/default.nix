@@ -31,11 +31,6 @@
 
   homebrew = {
     enable = true;
-    onActivation = {
-      cleanup = "zap";
-      autoUpdate = true;
-      upgrade = true;
-    };
     casks = [
       "1password"
       "ableton-live-suite"
