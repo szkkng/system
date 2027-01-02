@@ -81,7 +81,14 @@
     screencapture = {
       location = "~/Screenshots";
     };
+    trackpad = {
+      Clicking = true;
+      TrackpadThreeFingerDrag = true;
+    };
     NSGlobalDomain = {
+      ApplePressAndHoldEnabled = false;
+      KeyRepeat = 2;
+      InitialKeyRepeat = 15;
       _HIHideMenuBar = true;
     };
     ".GlobalPreferences" = {
