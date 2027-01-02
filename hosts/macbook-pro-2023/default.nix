@@ -100,8 +100,4 @@
     enableKeyMapping = true;
     remapCapsLockToControl = true;
   };
-
-  system.activationScripts.postActivation.text = ''
-    mkdir -p "$HOME/Screenshots"
-  '';
 }
